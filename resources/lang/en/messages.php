@@ -1,0 +1,95 @@
+<?php
+
+return [
+    'dashboard' => 'Dashboard',
+    'members' => 'Members',
+    'loans' => 'Loans',
+    'repayments' => 'Repayments',
+    'reports' => 'Reports',
+    'settings' => 'Settings',
+    'profile_settings' => 'Profile & Settings',
+    'security' => 'Security',
+    'notifications' => 'Notifications',
+    'logout' => 'Logout',
+    'welcome' => 'Welcome back',
+    'system_performance' => 'System Performance Dashboard',
+    
+    // Dashboard
+    'total_members' => 'Total Members',
+    'active_loans' => 'Active Loans',
+    'total_repaid' => 'Total Repaid',
+    'outstanding' => 'Outstanding',
+    'outstanding_loans' => 'Outstanding Loans',
+    'remaining_balance' => 'Remaining balance',
+    
+    // Filters
+    'filter_by_period' => 'Filter Performance Data',
+    'period' => 'Period',
+    'daily' => 'Daily',
+    'weekly' => 'Weekly',
+    'monthly' => 'Monthly',
+    'all_time' => 'All Time',
+    
+    // Growth
+    'growth' => 'Growth',
+    'vs_previous_period' => 'vs previous period',
+    
+    // Analytics
+    'system_analytics' => 'System Analytics',
+    'growth_overview' => 'Growth Overview',
+    'repayment_trends' => 'Repayment Trends',
+    'member_acquisition' => 'Member Acquisition',
+    'loan_status_distribution' => 'Loan Status Distribution',
+    'top_workstations' => 'Top Workstations',
+    'performance_comparison' => 'Performance Comparison',
+    'recent_activity' => 'Recent Activity',
+    'recent_disbursements' => 'Recent Disbursements',
+    'recent_repayments' => 'Recent Repayments',
+    'quick_actions' => 'Quick Actions',
+    'add_member' => 'Add Member',
+    'register_new_member' => 'Register new member',
+    'disburse_loan' => 'Disburse Loan',
+    'create_new_loan' => 'Create new loan',
+    'view_reports' => 'View Reports',
+    'detailed_analytics' => 'Detailed analytics',
+    'view_members' => 'View Members',
+    'all_members_list' => 'All members list',
+    
+    // UI Actions
+    'collapse' => 'Collapse',
+    'expand' => 'Expand',
+    
+    // Dashboard Cards & Metrics
+    'total_repaid' => 'Total Repaid',
+    'total_disbursement' => 'Total Disbursement',
+    'total_interest_income' => 'Interest Income',
+    'remaining_balance' => 'remaining balance',
+    'system_analytics' => 'System Analytics',
+    'growth_overview' => 'Growth Overview',
+    'system_performance_metrics' => 'System performance metrics',
+    'active_members' => 'Active Members',
+    'repayment_trends' => 'Repayment Trends',
+    'member_acquisition' => 'Member Acquisition',
+    'loan_status_distribution' => 'Loan Status Distribution',
+    'top_workstations' => 'Top Workstations',
+    'performance_comparison' => 'Performance Comparison',
+    'members_vs_repayments' => 'Members vs Repayments over time',
+    'members_added' => 'Members Added',
+    'recent_activity' => 'Recent Activity',
+    'recent_loans' => 'Recent Loans',
+    'no_recent_loans' => 'No recent loans',
+    'recent_disbursements' => 'Recent Disbursements',
+    'recent_repayments' => 'Recent Repayments',
+    'completed' => 'Completed',
+    'quick_actions' => 'Quick Actions',
+    'add_member' => 'Add Member',
+    'filter_performance_data' => 'Filter Performance Data',
+    'period' => 'Period',
+    'loans' => 'loans',
+    
+    // Status
+    'active' => 'Active',
+    'completed' => 'Completed',
+    'paid' => 'Paid',
+    'view_all' => 'View All',
+];

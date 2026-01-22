@@ -1,0 +1,95 @@
+<?php
+
+return [
+    'dashboard' => 'Dashibodi',
+    'members' => 'Wanajamii',
+    'loans' => 'Mikopo',
+    'repayments' => 'Kulipa Mikopo',
+    'reports' => 'Ripoti',
+    'settings' => 'Mipangilio',
+    'profile_settings' => 'Mipangilio ya Wasifu',
+    'security' => 'Usalama',
+    'notifications' => 'Arifa',
+    'logout' => 'Toka',
+    'welcome' => 'Karibu tena',
+    'system_performance' => 'Dashibodi ya Utendaji wa Mfumo',
+    
+    // Dashboard
+    'total_members' => 'Jumla ya Wanajamii',
+    'active_loans' => 'Mikopo Inayotumika',
+    'total_repaid' => 'Jumla Iliyolipwa',
+    'outstanding' => 'Baki Inayokaa',
+    'outstanding_loans' => 'Mikopo Inayokaa',
+    'remaining_balance' => 'Salio iliyobaki',
+    
+    // Filters
+    'filter_by_period' => 'Chuja Data ya Utendaji',
+    'period' => 'Kipindi',
+    'daily' => 'Kila Siku',
+    'weekly' => 'Kila Wiki',
+    'monthly' => 'Kila Mwezi',
+    'all_time' => 'Wakati Wote',
+    
+    // Growth
+    'growth' => 'Ukuaji',
+    'vs_previous_period' => 'vs kipindi kinachopita',
+    
+    // Analytics
+    'system_analytics' => 'Uchambuzi wa Mfumo',
+    'growth_overview' => 'Muhtasari wa Ukuaji',
+    'repayment_trends' => 'Mwelekeo wa Kulipa',
+    'member_acquisition' => 'Kupata Wanajamii Wapya',
+    'loan_status_distribution' => 'Usambazaji wa Hali ya Mikopo',
+    'top_workstations' => 'Kituo cha Kazi Kilichofanya Kazi Vizuri',
+    'performance_comparison' => 'Linganisho la Utendaji',
+    'recent_activity' => 'Shughuli za Karibuni',
+    'recent_disbursements' => 'Matoleo ya Karibuni',
+    'recent_repayments' => 'Kulipa Karibuni',
+    'quick_actions' => 'Vitendo vya Haraka',
+    'add_member' => 'Ongeza Mjamii',
+    'register_new_member' => 'Jisajili mjamii mpya',
+    'disburse_loan' => 'Gawa Mkopo',
+    'create_new_loan' => 'Tengeneza mkopo mpya',
+    'view_reports' => 'Tazama Ripoti',
+    'detailed_analytics' => 'Uchambuzi wa kina',
+    'view_members' => 'Tazama Wanajamii',
+    'all_members_list' => 'Orodha ya wanajamii wote',
+    
+    // UI Actions
+    'collapse' => 'Kukataa',
+    'expand' => 'Kupanua',
+    
+    // Dashboard Cards & Metrics
+    'total_repaid' => 'Jumla Iliyolipwa',
+    'total_disbursement' => 'Jumla ya Pesa Zilizotolewa',
+    'total_interest_income' => 'Mapato ya Riba',
+    'remaining_balance' => 'Salio iliyobaki',
+    'system_analytics' => 'Uchambuzi wa Mfumo',
+    'growth_overview' => 'Muhtasari wa Ukuaji',
+    'system_performance_metrics' => 'Miuni ya utendaji wa mfumo',
+    'active_members' => 'Wanajamii Wanatumika',
+    'repayment_trends' => 'Mwelekeo wa Kulipa',
+    'member_acquisition' => 'Kupata Wanajamii Wapya',
+    'loan_status_distribution' => 'Usambazaji wa Hali ya Mikopo',
+    'top_workstations' => 'Kituo cha Kazi Kilichofanya Kazi Vizuri',
+    'performance_comparison' => 'Linganisho la Utendaji',
+    'members_vs_repayments' => 'Wanajamii dhidi ya Kulipa kwa wakati',
+    'members_added' => 'Wanajamii Waliongezwa',
+    'recent_activity' => 'Shughuli za Karibuni',
+    'recent_loans' => 'Mikopo ya Karibuni',
+    'no_recent_loans' => 'Hakuna mikopo ya karibuni',
+    'recent_disbursements' => 'Matoleo ya Karibuni',
+    'recent_repayments' => 'Kulipa Karibuni',
+    'completed' => 'Imekamilika',
+    'quick_actions' => 'Vitendo vya Haraka',
+    'add_member' => 'Ongeza Mjamii',
+    'filter_performance_data' => 'Chuja Data ya Utendaji',
+    'period' => 'Kipindi',
+    'loans' => 'mikopo',
+    
+    // Status
+    'active' => 'Inayotumika',
+    'completed' => 'Imekamilika',
+    'paid' => 'Iulipwa',
+    'view_all' => 'Tazama Yote',
+];
